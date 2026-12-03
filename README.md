@@ -45,7 +45,7 @@ The project follows the strict **Model-View-Controller (MVC)** pattern to ensure
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://gitup.uni-potsdam.de/momand1/quizapp.git
+    git clone https://github.com/IstiqlalMomand/QuizApp.git
     cd quizapp
     ```
 
